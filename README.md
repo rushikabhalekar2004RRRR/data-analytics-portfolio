@@ -27,8 +27,7 @@ My data analytics projects will be added here as I continue building my portfoli
 ### Fashion Store Sales Analysis
 
 ## Dashboard Preview
-
-![RB Fashion StoreDashboard] (Dashboard.png)
+![Fashion Store Dashboard](Dashboard.png)
 
 ## Project File
 
