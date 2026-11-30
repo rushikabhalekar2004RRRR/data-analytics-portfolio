@@ -27,7 +27,7 @@ My data analytics projects will be added here as I continue building my portfoli
 
 ### 🎓 Certifications
 
-- Data Analytics – NMD Private Limited
+- Data Analytics – NMD 
 - Data Visualisation: Empowering Business with Effective Insights – Tata | Forage
 
 ### 📫 Connect With Me
