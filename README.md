@@ -23,7 +23,14 @@ I am an aspiring Data Analyst interested in transforming raw data into meaningfu
 
 ### 📁 Projects
 
-My data analytics projects will be added here as I continue building my portfolio.
+### 1. Fashion Store Sales Analysis
+
+- Tool: Microsoft Excel
+- Project Type:Data Analytics
+- Work Done:Data Cleaning, Data Analysis, Data Visualization and Dashboard Creation.
+- Files: Excel Project File and Dashboard Screenshot
+
+[View Project](Fashion_Store_Sales_Analysis/)
 ### Fashion Store Sales Analysis
 
 ## Dashboard Preview
