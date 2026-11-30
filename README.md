@@ -30,7 +30,7 @@ I am an aspiring Data Analyst interested in transforming raw data into meaningfu
 - Work Done:Data Cleaning, Data Analysis, Data Visualization and Dashboard Creation.
 - Files: Excel Project File and Dashboard Screenshot
 
-[View Project](Fashion_Store_Sales_Analysis/)
+[View Project](RB%20Fashion%20Store.xlsx)
 ### Fashion Store Sales Analysis
 
 ## Dashboard Preview
