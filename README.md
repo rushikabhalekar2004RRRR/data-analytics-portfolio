@@ -24,6 +24,15 @@ I am an aspiring Data Analyst interested in transforming raw data into meaningfu
 ### 📁 Projects
 
 My data analytics projects will be added here as I continue building my portfolio.
+### Fashion Store Sales Analysis
+
+## Dashboard Preview
+
+![RB Fashion StoreDashboard] (Dashboard.png)
+
+## Project File
+
+[Download Excel Project](RB%20Fashion%20Store.xlsx)
 
 ### 🎓 Certifications
 
