@@ -10,7 +10,7 @@ I am an aspiring Data Analyst interested in transforming raw data into meaningfu
 ### 🛠️ Technical Skills
 
 - **Excel:** Data Cleaning, Pivot Tables, Data Analysis
-- **SQL:** Queries, Joins, Subqueries, CTEs
+- **SQL:** Queries, Joins, Subqueries, CTEs, windows functions
 - **Power BI:** Power Query, DAX, Dashboard Development
 - **Python:** Fundamentals for Data Analysis
 
